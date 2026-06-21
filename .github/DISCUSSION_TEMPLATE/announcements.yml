@@ -1,0 +1,31 @@
+# ───────────────────────────────────────────────────────────────────
+#  BREEZIL - Announcements discussion form
+#  Path in the org .github repo:  .github/DISCUSSION_TEMPLATE/announcements.yml
+#  The file name must match the category slug ("announcements").
+# ───────────────────────────────────────────────────────────────────
+title: "[Announcement]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Maintainers only. Use this for releases, news, and org-wide updates.
+  - type: textarea
+    id: summary
+    attributes:
+      label: The short version
+      placeholder: One or two lines people can read at a glance.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      placeholder: What changed, why it matters, and any action people need to take.
+    validations:
+      required: true
+  - type: input
+    id: links
+    attributes:
+      label: Links
+      placeholder: Release notes, PRs, docs, anything relevant.
+
