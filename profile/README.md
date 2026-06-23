@@ -36,6 +36,7 @@ We care about three things:
 | [Breezil-Proxy](https://github.com/Breezil/Breezil-Proxy)                     | Minecraft 1.8.9 Hypixel proxy and JVM-injection toolkit with a plugin API     | `Active` |
 | [Breezil-Hypixel-Api](https://github.com/Breezil/Breezil-Hypixel-Api)         | Typed Hypixel API client: caching, rate-limit handling, and rich parsed types | `Active` |
 | [Breezil-Hypixel-Parsers](https://github.com/Breezil/Breezil-Hypixel-Parsers) | Pure, fully-typed parsers for Hypixel API JSON, every game mode covered       | `Active` |
+| [Breezil-Hypixel-Utils](https://github.com/Breezil/Breezil-Hypixel-Utils)     | Static Hypixel reference data and render helpers: ranks, colours, BedWars hub | `Active` |
 
 Browse everything on the [repositories page](https://github.com/orgs/Breezil/repositories).
 
